@@ -27,6 +27,7 @@
 /* Desktop nav */
 .navbar-navs {
   display: flex;
+  align-items: center;
   list-style-type: none;
   gap: 2px;
   margin: 0;
