@@ -9,6 +9,21 @@ export interface FeaturedProject {
 
 export const FEATURED_PROJECTS: readonly FeaturedProject[] = [
   {
+    title: "byte-diet",
+    description: {
+      section: "featured_projects",
+      desc: "byte_diet_desc",
+    },
+    url: "https://github.com/nazimcanislam/byte-diet",
+    tech: [
+      {
+        name: "Rust",
+        color: "orange",
+        theme: "tech",
+      },
+    ],
+  },
+  {
     title: "metaweave",
     description: {
       section: "featured_projects",
@@ -30,21 +45,6 @@ export const FEATURED_PROJECTS: readonly FeaturedProject[] = [
       desc: "gphotos_fixer_desc",
     },
     url: "https://github.com/nazimcanislam/gphotos-fixer",
-    tech: [
-      {
-        name: "Python",
-        color: "blue",
-        theme: "tech",
-      },
-    ],
-  },
-  {
-    title: "Shrinkify",
-    description: {
-      section: "featured_projects",
-      desc: "shrinkify_desc",
-    },
-    url: "https://github.com/nazimcanislam/shrinkify",
     tech: [
       {
         name: "Python",

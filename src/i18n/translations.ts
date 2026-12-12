@@ -34,10 +34,12 @@ export const translations = {
     },
     featured_projects: {
       title: "Featured Projects",
-      metaweave_desc: "Check your website before it ships: SEO, Open Graph, favicons, accessibility, security headers, broken links and more, in one fast Rust CLI.",
-      gphotos_fixer_desc: "Rescue your Google Photos Takeout export — handles every broken JSON naming variant Python can find.",
-      shrinkify_desc:
-        "Analyze media files, suggest codec conversions, detect duplicates, and generate a detailed HTML report.",
+      metaweave_desc:
+        "Check your website before it ships: SEO, Open Graph, favicons, accessibility, security headers, broken links and more, in one fast Rust CLI.",
+      gphotos_fixer_desc:
+        "Rescue your Google Photos Takeout export — handles every broken JSON naming variant Python can find.",
+      byte_diet_desc:
+        "Smart media auditor & safe compression desktop app (Tauri v2 + Rust). Audits video BPP & photo pixel density, shrinks bloated archives with GPU/CPU, and preserves EXIF, timestamps & folder structure.",
       fast_prime_finder_desc:
         "A way to find very large prime numbers from terminal.",
       word_warden_desc:
@@ -91,12 +93,12 @@ export const translations = {
         "I'm open to interesting conversations, collaborations, and opportunities. Feel free to reach out.",
       contact_button: "Get in Touch",
       open_source: "open_source",
-      sponsor_text: "If my work has saved you time, consider buying me a coffee. Every bit helps keep these projects alive.",
+      sponsor_text:
+        "If my work has saved you time, consider buying me a coffee. Every bit helps keep these projects alive.",
     },
     projects: {
       meta_title: "Projects — Nazımcan İslam",
-      meta_desc:
-        "Open-source and professional projects by Nazımcan İslam.",
+      meta_desc: "Open-source and professional projects by Nazımcan İslam.",
       hero_label: "projects",
       hero_title: "Projects",
       hero_subtitle:
@@ -109,7 +111,8 @@ export const translations = {
       no_desc: "No description provided.",
       section_title: "Open Source Work",
       lang_dist_label: "Language Distribution",
-      lang_dist_no_js: "Enable JavaScript to perform filtering in programming languages.",
+      lang_dist_no_js:
+        "Enable JavaScript to perform filtering in programming languages.",
       languages_word: "languages",
       count_word: "projects",
       filter_all: "All",
@@ -166,25 +169,29 @@ export const translations = {
       meta_desc: "A list of all the vehicles used by Nazımcan İslam.",
       hero_label: "uses",
       hero_title: "Uses",
-      hero_subtitle: "A list of all the tools, hardware, and software I use in my daily development processes, while designing, when playing games, and for organizing my life."
+      hero_subtitle:
+        "A list of all the tools, hardware, and software I use in my daily development processes, while designing, when playing games, and for organizing my life.",
     },
     footer: {
       navigation: "Navigation",
       social: "Social",
       systems_operational: "All systems operational",
-      systems_operational_no_js: "JavaScript is disabled, systems are shut down!",
+      systems_operational_no_js:
+        "JavaScript is disabled, systems are shut down!",
       status_tooltip: "Click to inspect system status in terminal",
     },
     command_palette: {
       title: "terminal@nazimcanislam.dev",
-      placeholder: "Type a command or search... (try 'help' or 'sudo rm -rf /')",
+      placeholder:
+        "Type a command or search... (try 'help' or 'sudo rm -rf /')",
       hint: "Use ↑↓ to navigate, ↵ to run, ESC to exit",
       no_results: "No matching commands. Type 'help' for available commands.",
       group_navigation: "Navigation",
       group_commands: "Terminal Commands",
       group_social: "Links & Social",
       copied: "Email address copied to clipboard!",
-      all_systems_healthy: "All systems operational. Latency: 18ms. 0 errors detected.",
+      all_systems_healthy:
+        "All systems operational. Latency: 18ms. 0 errors detected.",
     },
   },
   tr: {
@@ -222,10 +229,12 @@ export const translations = {
     },
     featured_projects: {
       title: "Öne Çıkan Projeler",
-      metaweave_desc: "Yayına almadan önce web sitenizi kontrol edin: SEO, Open Graph, favicon'lar, erişilebilirlik, güvenlik başlıkları, kırık bağlantılar ve daha fazlası; hepsi tek bir hızlı Rust CLI aracında.",
-      gphotos_fixer_desc: "Google Photos Takeout dışa aktarımınızı kurtarın — Python'ın bulabileceği her türlü bozuk JSON adlandırma varyasyonunu ele alır.",
-      shrinkify_desc:
-        "Medya dosyalarını analiz edin, kodek dönüştürme önerilerinde bulunun, kopyaları tespit edin ve ayrıntılı bir HTML raporu oluşturun.",
+      metaweave_desc:
+        "Yayına almadan önce web sitenizi kontrol edin: SEO, Open Graph, favicon'lar, erişilebilirlik, güvenlik başlıkları, kırık bağlantılar ve daha fazlası; hepsi tek bir hızlı Rust CLI aracında.",
+      gphotos_fixer_desc:
+        "Google Photos Takeout dışa aktarımınızı kurtarın — Python'ın bulabileceği her türlü bozuk JSON adlandırma varyasyonunu ele alır.",
+      byte_diet_desc:
+        "Akıllı medya denetleyicisi ve güvenli sıkıştırma masaüstü uygulaması (Tauri v2 + Rust). Video BPP'sini ve fotoğraf piksel yoğunluğunu denetler, şişkin arşivleri GPU/CPU ile küçültür ve EXIF, zaman damgaları ve klasör yapısını korur.",
       fast_prime_finder_desc:
         "Çok büyük asal sayıları terminal'den bulmanın bir yolu.",
       word_warden_desc:
@@ -280,7 +289,8 @@ export const translations = {
         "İlginç konuşmalara, iş birliklerine ve fırsatlara açığım. İletişime geçmekten çekinme.",
       contact_button: "İletişime Geç",
       open_source: "açık_kaynak",
-      sponsor_text: "Eğer çalışmalarım size zaman kazandırdıysa, bana bir kahve ısmarlamayı düşünebilirsiniz. Her küçük katkı bu projelerin devam etmesine yardımcı oluyor.",
+      sponsor_text:
+        "Eğer çalışmalarım size zaman kazandırdıysa, bana bir kahve ısmarlamayı düşünebilirsiniz. Her küçük katkı bu projelerin devam etmesine yardımcı oluyor.",
     },
     projects: {
       meta_title: "Projeler — Nazımcan İslam",
@@ -297,7 +307,8 @@ export const translations = {
       no_desc: "Açıklama belirtilmemiş.",
       section_title: "Açık Kaynak Çalışmaları",
       lang_dist_label: "Dil Dağılımı",
-      lang_dist_no_js: "Programlama dillerinde filtreleme yapabilmek için JavaScript'i etkinleştirin.",
+      lang_dist_no_js:
+        "Programlama dillerinde filtreleme yapabilmek için JavaScript'i etkinleştirin.",
       languages_word: "dil",
       count_word: "proje",
       filter_all: "Tümü",
@@ -356,7 +367,8 @@ export const translations = {
       meta_desc: "Nazımcan İslam'ın kullandığı tüm araçların bir listesi.",
       hero_label: "kullanımlar",
       hero_title: "Kullanımlar",
-      hero_subtitle: "Günlük geliştirme süreçlerimde, tasarım yaparken, oyun oynarken ve hayatımı düzenlerken kullandığım tüm araçların, donanımların ve yazılımların bir listesi."
+      hero_subtitle:
+        "Günlük geliştirme süreçlerimde, tasarım yaparken, oyun oynarken ve hayatımı düzenlerken kullandığım tüm araçların, donanımların ve yazılımların bir listesi.",
     },
     footer: {
       navigation: "Navigasyon",
@@ -367,14 +379,17 @@ export const translations = {
     },
     command_palette: {
       title: "terminal@nazimcanislam.dev",
-      placeholder: "Bir komut yaz veya ara... ('help' veya 'sudo rm -rf /' dene)",
+      placeholder:
+        "Bir komut yaz veya ara... ('help' veya 'sudo rm -rf /' dene)",
       hint: "Gezinmek için ↑↓, çalıştırmak için ↵, çıkış için ESC",
-      no_results: "Eşleşen komut bulunamadı. Kullanılabilir komutlar için 'help' yaz.",
+      no_results:
+        "Eşleşen komut bulunamadı. Kullanılabilir komutlar için 'help' yaz.",
       group_navigation: "Sayfalar",
       group_commands: "Terminal Komutları",
       group_social: "Bağlantılar",
       copied: "E-posta adresi panoya kopyalandı!",
-      all_systems_healthy: "Tüm sistemler çalışıyor. Gecikme: 18ms. 0 hata tespit edildi.",
+      all_systems_healthy:
+        "Tüm sistemler çalışıyor. Gecikme: 18ms. 0 hata tespit edildi.",
     },
   },
 } as const;

@@ -191,8 +191,8 @@ export const profile = {
       },
       org: { tr: "Kendi projelerim", en: "My own projects" },
       summary: {
-        tr: "Kendi araçlarımı kurarak ve açık kaynağa katkıda bulunarak üretmeye devam ediyorum: video sıkıştırma için masaüstü uygulaması Shrinkify, Google Photos Takeout düzeltici gphotos-fixer, web sitelerini yayınlamadan önce meta verileri kontrol etmeyi amaçlayan CLI araç Metaweave ve Astro ile geliştirdiğim bu portföy sitesi. Kalıplarla değil, temelden düşünerek çözüyorum.",
-        en: "Still building — shipping my own tools and contributing to open source: Shrinkify (a desktop app for video compression), gphotos-fixer (a Google Photos Takeout fixer), Metaweave (a CLI tool designed to check metadata before publishing websites) and this portfolio site built with Astro. I solve things by reasoning from first principles, not from templates.",
+        tr: "Kendi araçlarımı kurarak ve açık kaynağa katkıda bulunarak üretmeye devam ediyorum: video sıkıştırma için masaüstü uygulaması Shrinkify ve ByteDiet, Google Photos Takeout düzeltici gphotos-fixer, web sitelerini yayınlamadan önce meta verileri kontrol etmeyi amaçlayan CLI araç Metaweave ve Astro ile geliştirdiğim bu portföy sitesi. Kalıplarla değil, temelden düşünerek çözüyorum.",
+        en: "Still building — shipping my own tools and contributing to open source: Shrinkify and ByteDiet (a desktop app for video compression), gphotos-fixer (a Google Photos Takeout fixer), Metaweave (a CLI tool designed to check metadata before publishing websites) and this portfolio site built with Astro. I solve things by reasoning from first principles, not from templates.",
       },
       tags: [
         "Python",
@@ -202,6 +202,7 @@ export const profile = {
         "JavaScript",
         "TypeScript",
         "Rust",
+        "Tauri",
         "Open Source",
       ],
     },
